@@ -1,0 +1,187 @@
+{
+  "version": "1.2",
+  "type": "triangle",
+  "lengths": {
+    "AC": 5,
+    "DC": 4
+  },
+  "angles": {
+    "A": {
+      "deg": 90,
+      "show_measured": true,
+      "tolerance": 0.01
+    }
+  },
+  "constraints": {
+    "right_at": [
+      "A"
+    ],
+    "perp": [
+      [
+        "A",
+        "D",
+        "B",
+        "C"
+      ]
+    ],
+    "collinear": [
+      [
+        "B",
+        "D",
+        "C"
+      ]
+    ]
+  },
+  "points": {
+    "D": {
+      "role": "aux",
+      "hint": [
+        {
+          "type": "on",
+          "target": "BC"
+        },
+        {
+          "type": "between",
+          "pts": [
+            "B",
+            "C"
+          ]
+        }
+      ]
+    }
+  },
+  "seed": {
+    "A": [
+      -3.5999999999999996,
+      -0.6000000000000001,
+      0.0
+    ],
+    "B": [
+      -2.76,
+      -0.6000000000000001,
+      0.0
+    ],
+    "C": [
+      -3.599999999999999,
+      3.599999999999999,
+      0.0
+    ]
+  },
+  "box": {
+    "min": [
+      -3.8,
+      -0.8
+    ],
+    "max": [
+      4.8,
+      3.8
+    ],
+    "margin": 0.2
+  },
+  "border_order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "extras": [
+    {
+      "type": "seg",
+      "from": "A",
+      "to": "D"
+    },
+    {
+      "type": "right_angle",
+      "p1": "B",
+      "p2": "A",
+      "p3": "C",
+      "length": 0.35
+    },
+    {
+      "type": "len_label",
+      "from": "A",
+      "to": "C",
+      "text": "5",
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "len_label",
+      "from": "D",
+      "to": "C",
+      "text": "4",
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "len_label",
+      "from": "B",
+      "to": "D",
+      "text": "x",
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "len_label",
+      "from": "A",
+      "to": "D",
+      "text": "y",
+      "offset": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "point_labels": {
+    "A": "UR",
+    "B": "DL",
+    "C": "DR",
+    "D": "DL"
+  },
+  "solver": {
+    "baseline": [
+      "B",
+      "C"
+    ],
+    "enforce_ccw": true,
+    "tolerance": 1e-07
+  },
+  "style": {
+    "stroke": 3,
+    "color": "#333333"
+  },
+  "meta": {
+    "problem_id": "AUTO",
+    "source": "auto",
+    "note": "Right triangle with altitude to hypotenuse"
+  },
+  "original_points": {
+    "A": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "B": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "C": [
+      3.061616997868383e-16,
+      5.0,
+      0.0
+    ]
+  },
+  "scale_factor": 0.8399999999999999,
+  "warnings": [],
+  "status": "solved"
+}

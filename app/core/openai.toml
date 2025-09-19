@@ -1,0 +1,39 @@
+# OpenAI GPT-5 Configuration for a_ocr
+[model]
+name = "gpt-5"
+version = "5.0"
+description = "GPT-5 Vision model for mathematical problem analysis"
+
+[capabilities]
+vision = true
+text_generation = true
+mathematical_reasoning = true
+image_analysis = true
+json_output = true
+
+[parameters]
+max_tokens = 4000
+temperature = 0.1
+top_p = 1.0
+frequency_penalty = 0.0
+presence_penalty = 0.0
+
+[input]
+supported_formats = ["png", "jpg", "jpeg", "gif", "bmp"]
+max_image_size = "20MB"
+text_prompt = true
+
+[output]
+format = "json"
+schema = "mathematical_problem_analysis"
+structure = "structured_outline"
+
+[performance]
+response_time = "fast"
+accuracy = "high"
+reliability = "excellent"
+
+[usage]
+purpose = "mathematical_problem_analysis"
+domain = "education"
+target_audience = "middle_school_students"
